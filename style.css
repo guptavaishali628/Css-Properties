@@ -1,0 +1,23 @@
+/*-----------------color property----------------------------------*/
+
+h3{
+    color: green;
+}
+
+pre{
+    color: rgb(4, 51, 4);
+}
+
+button{
+    color:white;
+}
+
+/*------------------Background color property-----------------------*/
+
+body{
+    background-color: rgb(255,255,255);
+}
+
+button{
+    background-color:green;
+}
